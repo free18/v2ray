@@ -30,10 +30,10 @@ PS:如果不能正常更新，请在外网状态下更新-(安卓版Clash请使�
 🟢免费订阅收集于网络，长期更新，新手请看教程
 
 ———★V2ray订阅✶———
-https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/list.txt
-https://raw.githubusercontent.com/free-nodes/v2rayfree/main/sub
-https://raw.githubusercontent.com/zhuhaiuk/free-nodes/main/nodes.txt
-https://yivd7j.absslk.xyz/4ea5939385ac29124f1e0634f8f03c2d
+- https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/list.txt
+- https://raw.githubusercontent.com/free-nodes/v2rayfree/main/sub
+- https://raw.githubusercontent.com/zhuhaiuk/free-nodes/main/nodes.txt
+- https://yivd7j.absslk.xyz/4ea5939385ac29124f1e0634f8f03c2d
 https://raw.githubusercontent.com/snakem982/proxypool/main/source/v2ray-2.txt
 https://raw.githubusercontent.com/ripaojiedian/freenode/main/sub
 https://raw.githubusercontent.com/Pawdroid/Free-servers/main/sub
