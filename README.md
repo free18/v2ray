@@ -27,9 +27,30 @@
 
 PS:如果不能正常更新，请在外网状态下更新-(安卓版Clash请使用Clash Meta)
 
-🚀通用订阅：https://ghfast.top/https://raw.githubusercontent.com/free18/v2ray/refs/heads/main/v.txt
+🟢免费订阅收集于网络，长期更新，新手请看教程
 
-🚀Clash Meta订阅：https://ghfast.top/https://raw.githubusercontent.com/free18/v2ray/refs/heads/main/c.yaml
+———★V2ray订阅✶———
+https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/list.txt
+https://raw.githubusercontent.com/free-nodes/v2rayfree/main/sub
+https://raw.githubusercontent.com/zhuhaiuk/free-nodes/main/nodes.txt
+https://yivd7j.absslk.xyz/4ea5939385ac29124f1e0634f8f03c2d
+https://raw.githubusercontent.com/snakem982/proxypool/main/source/v2ray-2.txt
+https://raw.githubusercontent.com/ripaojiedian/freenode/main/sub
+https://raw.githubusercontent.com/Pawdroid/Free-servers/main/sub
+https://clashgithub.com/wp-content/uploads/rss/20261216.txt (需更改日期)
+https://static.v2rayshare.net/2026/12/20261216.txt (需更改日期)
+https://nodesub.wanzhuanmi.com/2026/12/wzjd-20261216.txt (需更改日期)
+
+———★Clash Meta订阅✶———
+https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/list.meta.yml
+https://raw.githubusercontent.com/zhuhaiuk/free-nodes/main/clash_config.yaml
+https://yivd7j.absslk.xyz/4ea5939385ac29124f1e0634f8f03c2d
+https://raw.githubusercontent.com/snakem982/proxypool/main/source/clash-meta-2.yaml
+https://raw.githubusercontent.com/ripaojiedian/freenode/main/clash
+https://raw.githubusercontent.com/Pawdroid/Free-servers/main/sub
+https://clashgithub.com/wp-content/uploads/rss/20261216.yml (需更改日期)
+https://static.v2rayshare.net/2026/12/20261216.yaml (需更改日期)
+https://nodesub.wanzhuanmi.com/2026/12/wzjd-20261216.txt (需更改日期)
 
 **【免费白嫖-安易VPN】不限流量，赠送365天** [官网地址](https://www.anyi555.com/?mid=1033)
 
