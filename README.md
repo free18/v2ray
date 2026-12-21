@@ -116,15 +116,15 @@ trojan://Puj01Rc8UcA9IzcFcYOs8KMOhCz6aX2Q@mfyousheng.nl.eu.org:443?security=tls&
 
 使用方法：复制到电报，点发送，再点开
 
-+ tg://proxy?server=151.242.182.218&port=41520&secret=dd094b8c446b8366507735d6416a528fbf
++ tg://proxy?server=34.87.5.76&port=12345&secret=ee2b7d343c0e8e05b4f742b1aa5d8318047777772e6d6963726f736f66742e636f6d
 
-+ tg://proxy?server=151.242.182.218&port=17170&secret=dd917cf7e559d4106b558033920db4c019
- 
-+ tg://proxy?server=151.242.182.218&port=40018&secret=dd5252926cc667b40ad2272ddd706c7b34
++ tg://proxy?server=34.87.5.76&port=12346&secret=ee2b7d343c0e8e05b4f742b1aa5d8318047777772e6d6963726f736f66742e636f6d
 
-+ tg://proxy?server=151.242.182.218&port=24272&secret=dd34fe2b5a4dfdfd9f2e5cca9bd9b9e21f
++ tg://proxy?server=34.87.5.76&port=12347&secret=ee2b7d343c0e8e05b4f742b1aa5d8318047777772e6d6963726f736f66742e636f6d
 
-+ tg://proxy?server=151.242.182.218&port=44599&secret=dd26a4980bc85d3145534341c3c76c3570 
++ tg://proxy?server=82.27.116.188&port=20007&secret=ee4378e4366ab0f75e67eac75905edef587777772e6d6963726f736f66742e636f6d
+
++ tg://proxy?server=82.27.116.189&port=20008&secret=eef46454375b529b922dbf13fea69aec0b7777772e6d6963726f736f66742e636f6d
 
 ====================================================
 
