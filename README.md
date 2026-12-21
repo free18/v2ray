@@ -15,9 +15,7 @@
 
 ## 便宜机场推荐（速度快价格便宜）
 
-**【飞鸟云机场】优惠码：150m0Une** [点击注册](https://fn3.170809.xyz/#/register?code=150m0Une)
-
-**【😚乌龟加速😚新上线的中转机场】优惠码：VV888** [点击注册](http://wgjsq.net/#/login?code=VYpJWjFb)
+**【飞鸟云机场/1元月】优惠码*无需优惠码* [点击注册](https://fn3.170809.xyz/#/register?code=150m0Une)
 
 **【各种帐号购买】** [点击注册](https://wandoukj.eu.org/)
 
