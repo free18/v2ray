@@ -101,13 +101,9 @@ trojan://Puj01Rc8UcA9IzcFcYOs8KMOhCz6aX2Q@mfyousheng.nl.eu.org:443?security=tls&
 使用方法：复制到电报，点发送，再点开
 
 + tg://proxy?server=34.87.5.76&port=12345&secret=ee2b7d343c0e8e05b4f742b1aa5d8318047777772e6d6963726f736f66742e636f6d
-
 + tg://proxy?server=34.87.5.76&port=12346&secret=ee2b7d343c0e8e05b4f742b1aa5d8318047777772e6d6963726f736f66742e636f6d
-
 + tg://proxy?server=34.87.5.76&port=12347&secret=ee2b7d343c0e8e05b4f742b1aa5d8318047777772e6d6963726f736f66742e636f6d
-
 + tg://proxy?server=82.27.116.188&port=20007&secret=ee4378e4366ab0f75e67eac75905edef587777772e6d6963726f736f66742e636f6d
-
 + tg://proxy?server=82.27.116.189&port=20008&secret=eef46454375b529b922dbf13fea69aec0b7777772e6d6963726f736f66742e636f6d
 
 ====================================================
